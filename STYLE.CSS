@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: .playfair-display-<uniquifier> {
+            font-family: "Playfair Display", serif;
+            font-optical-sizing: auto;
+            font-weight: <weight>;
+            font-style: normal;
+
+        };
+        body{
+            width: 100;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+      background: whitesmoke;
+    background-image: url(C: \Users\pcc\Desktop\12 TH MARKSHEET.jpg);
+    
+
+        }
+       .CALCULATOR{
+        border: 10PX solid #f00639;
+        padding: 20PX;
+        border-radius: 20PX;
+        background: transparent;
+        box-shadow: -9PX -9PX 10px;
+        background-color: aliceblue;
+            
+
+
+
+
+        }
+        input{
+            width: 100;
+            border: #5adef0;
+            padding: 24px;
+            margin: 20px;
+            background: transparent;
+            box-shadow: darkmagenta;
+            font-size: 40px;
+            text-align: right;
+            cursor: pointer;
+            color: #fa4f4f;
+
+        }
+        input:: ::placeholder {
+        color: #5adef0;
+        font-style: italic ;
+        caret-color: #d30856;
+        border: #d30856;
+        
+
+}
+       
+        button {
+          border: #f70b0b;
+            width: 120px;
+            height: 100px;
+            margin: 5px;
+            border-radius: 50px;
+            background: transparent;
+            color: #1903e2dc;
+            font-size: 40px;
+            box-shadow: -8PX -9PX 15PX ;
+            background-color: #5adef0;
+
+
+
+
+}
+.equalbtn{
+    background-color: #f7071b;
+    
+}
+.operator{
+    color: #0e0102f3;
+    background-color: #2cf5b857;
+}
+
+
+
